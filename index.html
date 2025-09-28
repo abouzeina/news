@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Document</title>
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark position-fixed w-100 z-3">
+
+  <a class="navbar-brand ms-5" href="#">Navbar</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+    <div class="navbar-nav">
+      <a class="nav-item nav-link active" href="#bs">business </a>
+      <a class="nav-item nav-link" href="#en">entertainment</a>
+      <a class="nav-item nav-link" href="#h">health</a>
+
+    </div>
+
+  </div>
+</nav>
+
+
+
+    <div class="container d-flex flex-column align-items-center justify-content-center" id="bs">
+        <div class="bg-primary  my-5 rounded">
+            <h1>Top business headlines in the US </h1>
+        </div>
+    <div class="row  d-flex justify-content-center business"></div>
+    </div>
+
+
+    <div class="container d-flex flex-column align-items-center justify-content-center" id="en">
+        <div class="bg-success my-5 rounded">
+            <h1>Top entertainment headlines in the US </h1>
+        </div>
+    <div class="row  d-flex justify-content-center entertainment"></div>
+    </div>
+
+
+    <div class="container d-flex flex-column align-items-center justify-content-center" id="h">
+        <div class="bg-danger my-5 rounded">
+            <h1>Top health headlines in the US </h1>
+        </div>
+    <div class="row  d-flex justify-content-center health"></div>
+    </div>
+
+
+    </div>
+    <script src="node_modules/@popperjs/core/dist/umd/popper.min.js"></script>
+    <script src="node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
